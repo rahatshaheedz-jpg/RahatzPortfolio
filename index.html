@@ -17,8 +17,8 @@ document.documentElement.classList.add('js')
 // The logo intro plays once per visit, never for people who asked for less motion or came for one film.
 try { if (!sessionStorage.intro && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro') } catch {}
 </script>
-  <script type="module" crossorigin src="./assets/main-CS_JkEnq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-ER-mbEnS.css">
+  <script type="module" crossorigin src="./assets/main-Cs5AXQWr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-CEjTDVzS.css">
 </head>
 <body>
 <button id="intro" type="button" aria-label="Skip the intro"><video muted playsinline></video><span>Skip</span></button>
@@ -36,7 +36,10 @@ try { if (!sessionStorage.intro && !location.hash && !matchMedia('(prefers-reduc
     <div class="stage">
       <div class="still" aria-hidden="true"><span>RAHAT</span><img src="./img/person.webp" alt="" width="1300" height="1950"></div>
       <h1 class="sr">Rahat Bin Shaheed</h1>
-      <p class="lede">I direct and edit films in Dhaka.<span class="in"><br>Scroll to go in through the lens.</span></p>
+      <div class="lede">
+        <button type="button" data-watch>Watch my intro, 0:48</button>
+        <p>I direct and edit films in Dhaka.<span class="in"><br>Scroll to go in through the lens.</span></p>
+      </div>
     </div>
   </section>
 
