@@ -17,8 +17,16 @@ document.documentElement.classList.add('js')
 // The logo intro plays once per visit, never for people who asked for less motion or came for one film.
 try { if (!sessionStorage.intro && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro') } catch {}
 </script>
-  <script type="module" crossorigin src="./assets/main-C-9zxVJV.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-CgatNsSq.css">
+<link rel="canonical" href="https://rahatshaheedz-jpg.github.io/RahatzPortfolio/">
+<meta property="og:url" content="https://rahatshaheedz-jpg.github.io/RahatzPortfolio/">
+<meta property="og:image" content="https://rahatshaheedz-jpg.github.io/RahatzPortfolio/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rahat holding a camera to his face, with his name in large letters behind him">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahat Bin Shaheed","url":"https://rahatshaheedz-jpg.github.io/RahatzPortfolio/","image":"https://rahatshaheedz-jpg.github.io/RahatzPortfolio/img/share.jpg","jobTitle":["Creative director","Video editor","Content strategist"],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"}}</script>
+  <script type="module" crossorigin src="./assets/main-Chg_UAkT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-U9jdP-8Z.css">
 </head>
 <body>
 <button id="intro" type="button" aria-label="Skip the intro"><video muted playsinline></video><span>Skip</span></button>
@@ -62,17 +70,17 @@ try { if (!sessionStorage.intro && !location.hash && !matchMedia('(prefers-reduc
   </section>
 
   <div class="day">
-    <section class="doors" aria-label="More pages">
-      <a href="films.html"><b>Films</b><span>All six, on one wall.</span></a>
-      <a href="services.html"><b>Services</b><span>What you can hire me for, and how a project runs.</span></a>
-      <a href="about.html"><b>About</b><span>Who is behind the camera.</span></a>
-      <a href="contact.html"><b>Contact</b><span>Tell me what you want to make.</span></a>
+    <section class="yours">
+      <h2><span>Let’s make</span> <b>YOURS</b></h2>
+      <img src="./img/person-day.webp" alt="" loading="lazy" width="1400" height="2100">
+      <p><a class="go" href="contact.html">Start a project</a><a href="films.html">See all six films</a></p>
     </section>
     <footer><span>© 2026 Rahat Bin Shaheed</span><span>It’s <time id="clock">--:--</time> in Dhaka</span></footer>
   </div>
 </main>
 <dialog id="player" aria-label="Film">
   <video controls playsinline preload="metadata"></video>
+  <div class="after" hidden><button type="button" data-next></button><a href="contact.html">Start a project</a></div>
   <button type="button" data-close>Close</button>
 </dialog>
 </body>
